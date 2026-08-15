@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from typing import Iterable
+from collections.abc import Iterable
 
 from attrs import define
 
@@ -52,14 +52,14 @@ class IntervalTree[T](ABC):
         # Syntax: tree[a:b]
         if isinstance(time, slice):
             self.add(Interval(
-                A=time.start,
-                B=time.stop,
+                a=time.start,
+                b=time.stop,
                 data=data,
             ))
 
         else:
             # Syntax: tree[a]
             self.add(Interval(
-                A=time,B=time,
+                a=time,b=time,
                 data=data,
             ))

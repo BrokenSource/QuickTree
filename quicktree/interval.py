@@ -4,10 +4,10 @@ from attrs import define
 @define(frozen=True, eq=False)
 class Interval[T]:
 
-    A: float
+    a: float
     """Interval start"""
 
-    B: float
+    b: float
     """Interval end"""
 
     data: T
@@ -15,7 +15,7 @@ class Interval[T]:
 
     def is_point(self) -> bool:
         """Whether start equals ending"""
-        return (self.A == self.B)
+        return (self.a == self.b)
 
     def __hash__(self) -> int:
         return id(self.data)

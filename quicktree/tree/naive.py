@@ -18,15 +18,15 @@ class NaiveTree[T](IntervalTree[T]):
 
     def at(self, time: float) -> Iterable[Interval[T]]:
         for I in self.intervals:
-            if I.A <= time < I.B:
+            if I.a <= time < I.b:
                 yield I
 
     def cross(self, A: float, B: float) -> Iterable[Interval[T]]:
         for I in self.intervals:
-            if (I.A <= B) and (A <= I.B):
+            if (I.a <= B) and (A <= I.b):
                 yield I
 
     def inside(self, A: float, B: float) -> Iterable[Interval[T]]:
         for i in self.intervals:
-            if (i.A >= A) and (i.B <= B):
+            if (i.a >= A) and (i.b <= B):
                 yield i
