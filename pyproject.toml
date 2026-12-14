@@ -1,7 +1,7 @@
 [project]
 name        = "quicktree"
 description = "🌲 Fast interval trees for python"
-version     = "0.1.0"
+version     = "0.0.1"
 license     = "MIT"
 readme      = "readme.md"
 requires-python = ">=3.12" # PEP 695
